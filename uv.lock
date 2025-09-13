@@ -89,7 +89,7 @@ wheels = [
 ]
 
 [[package]]
-name = learn-cf-workers-py
+name = "learn-cf-workers-py"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

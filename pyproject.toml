@@ -1,14 +1,14 @@
 [project]
-name = learn-cf-workers-py
+name = "learn-cf-workers-py"
 version = "0.1.0"
-description = "Add your description here"
+description = "Testing Cloudflare Python workers"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "webtypy>=0.1.7",
+  "webtypy>=0.1.7",
 ]
 
 [dependency-groups]
 dev = [
-    "workers-py"
+  "workers-py"
 ]
